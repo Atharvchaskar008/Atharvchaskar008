@@ -60,7 +60,7 @@ The all-seeing AI analyst for GitHub repos. A swarm of specialised agents parses
 dependency graphs, reverse-engineers architecture into Structurizr **C4 models**, scans for CVEs and insecure
 patterns, computes blast radius, drafts remediation patches, and streams the whole run live over Server-Sent Events.  
 **Skills:** Python (Flask + LangGraph) · AST analysis · C4 / Mermaid.js · OSV & CVE scanning · React · SSE  
-*Built as a Nexus Spring of Code 2026 (NSoC'26) project.*
+*Open source under MIT — grew out of RepoSense, built for the JacHacks global hackathon.*
 
 ### [AgentCraft](https://github.com/Atharvchaskar008/Agentcraft) — MCP Servers for Small Businesses, No Code
 Describe your business, attach your spreadsheets, and get a secure **Model Context Protocol** server that
