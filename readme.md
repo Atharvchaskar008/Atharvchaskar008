@@ -38,14 +38,6 @@ Currently pursuing Computer Engineering.
 
 ## Featured Projects
 
-### [Nivaran](https://github.com/Atharvchaskar008/Nivaran) — Agentic AI Civic Grievance Platform
-A multi-surface grievance intelligence and command system built for Nanded District: an Android citizen
-app, an officer command centre, and a 5-node LangGraph orchestration backend. Its defining idea is a
-**deterministic policy gate that overrides the AI** — LLMs extract, translate and recommend, but statutory
-rules force human review, PII masking and taluka-level coordinates on every sensitive or low-confidence ticket.  
-**Skills:** LangGraph · FastAPI · Supabase (pgvector) · React + TypeScript + Vite · Expo React Native · Docker  
-[Live command centre](https://nivaran.3.27.224.177.sslip.io/) · [OpenAPI docs](https://nivaran.3.27.224.177.sslip.io/docs)
-
 ### [A.T.L.A.S.](https://github.com/Atharvchaskar008/ATLAS) — Automated Valuation & Mortgage Risk Engine
 An institutional AVM for Indian housing finance that fuses 5,845 registered sale deeds, inverse-distance
 weighted geospatial interpolation and hedonic gradient-boosting regression against IGR Maharashtra ready-reckoner
